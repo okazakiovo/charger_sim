@@ -1,0 +1,21 @@
+# 编译产物
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+charger-sim
+test_codec
+
+# Visual Studio 生成目录
+bin/
+obj/
+.vs/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 日志
+*.log
